@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="인프라 보안을 향해 꾸준히 배우고 도전하는 이동호의 포트폴리오">
+  <title>이동호 | Infrastructure Security Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0a1020;--panel:#111b31;--muted:#a8b4ca;--text:#f4f7fc;--accent:#69d5c5;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,"Noto Sans KR",sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(10,16,32,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
+    .hero{padding:112px 0 94px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.12;letter-spacing:-.055em;margin:18px 0 24px}
+    h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;color:#c6d0e0;max-width:650px}
+    .actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.btn{padding:12px 19px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--line)}
+    .btn.primary{background:var(--accent);color:#07151b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .hero-card{padding:28px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#172541,#10192c);box-shadow:0 25px 70px #0004}
+    .hero-card .initial{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;background:#69d5c51c;color:var(--accent);font-size:28px;font-weight:800;margin-bottom:22px}
+    .hero-card h2{font-size:20px;margin:0 0 8px}.hero-card p{color:var(--muted);font-size:14px;margin:0}
+    .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.quick div{padding:13px;background:#ffffff08;border-radius:10px}
+    .quick strong{display:block;font-size:19px}.quick span{color:var(--muted);font-size:12px}
+    section{padding:78px 0;border-top:1px solid var(--line)}.section-tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.15em}
+    h2.section-title{font-size:34px;letter-spacing:-.04em;margin:8px 0 30px}.intro{max-width:760px;color:#c6d0e0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:23px}
+    .card .num{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.1em}.card h3{margin:10px 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:9px 14px;border:1px solid #69d5c54a;border-radius:999px;color:#d9f8f2;background:#69d5c50c;font-size:13px}
+    .timeline{border-left:1px solid #69d5c566;margin-left:8px;padding-left:25px;display:grid;gap:24px}.item{position:relative}.item:before{content:"";position:absolute;left:-31px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #69d5c51a}
+    .item h3{margin:0 0 5px;font-size:17px}.item p{margin:0;color:var(--muted);font-size:14px}
+    .quote{font-size:clamp(23px,3vw,34px);font-weight:700;line-height:1.45;letter-spacing:-.04em;max-width:850px}.quote span{color:var(--accent)}
+    footer{padding:34px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:76px 0}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:12px}.navlinks a:nth-child(2){display:none}.hero-card{max-width:480px}section{padding:60px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">DONGHO<span>.</span></a>
+  <div class="navlinks"><a href="#about">소개</a><a href="#experience">경험</a><a href="#skills">기술</a><a href="#goal">목표</a></div>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Infrastructure Security · Portfolio</div>
+      <h1>한다면,<br><em>끝까지 노력합니다.</em></h1>
+      <p class="lead">안녕하십니까. 인프라 보안을 향해 배우고 도전하는 이동호입니다. 네트워크와 시스템을 이해하고, 안정적인 IT 인프라를 지키는 보안 전문가로 성장하고자 합니다.</p>
+      <div class="actions"><a class="btn primary" href="#about">저를 소개합니다</a><a class="btn" href="#goal">커리어 목표 보기</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="initial">DH</div><h2>이동호</h2><p>Infrastructure Security Learner</p>
+      <div class="quick">
+        <div><strong>5+</strong><span>IT 교육 과정 경험</span></div>
+        <div><strong>3년제</strong><span>정보통신공학 전공</span></div>
+        <div><strong>Network</strong><span>네트워크 실습 경험</span></div>
+        <div><strong>Security</strong><span>인프라 보안 관심 분야</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-tag">01 / ABOUT ME</div><h2 class="section-title">저를 소개합니다</h2>
+    <p class="intro">저는 서일대학교 정보통신공학과 3년제 과정을 졸업했습니다. 지금까지 5개의 IT 교육 과정을 경험하며 네트워크, 시스템, 클라우드 및 보안 분야의 기초 역량을 쌓아왔습니다. 또한 인턴과 아르바이트를 통해 실제 업무 환경을 경험했고, 시스템 엔지니어와 네트워크 엔지니어 관련 실무를 접했습니다.</p>
+    <p class="intro">새로운 기술을 접할 때 단순히 명령어를 외우는 데 그치지 않고, 왜 필요한지와 실제 환경에서 어떻게 활용되는지를 이해하려고 노력합니다.</p>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-tag">02 / EXPERIENCE</div><h2 class="section-title">배움과 경험</h2>
+    <div class="grid">
+      <article class="card"><div class="num">EDUCATION</div><h3>정보통신공학 전공</h3><p>서일대학교 정보통신공학과 3년제 졸업. IT 인프라의 기반이 되는 통신과 네트워크에 대한 학습 경험을 보유하고 있습니다.</p></article>
+      <article class="card"><div class="num">IT TRAINING</div><h3>5개의 IT 교육 과정</h3><p>다양한 교육 과정을 통해 네트워크, 시스템, 클라우드 및 보안 관련 기술을 학습하고 실습했습니다.</p></article>
+      <article class="card"><div class="num">FIELD EXPERIENCE</div><h3>인턴 및 업무 경험</h3><p>시스템 엔지니어와 네트워크 엔지니어 관련 인턴 경험을 비롯해 여러 업무 환경에서 협업과 현장 업무를 경험했습니다.</p></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-tag">03 / INTERESTS & SKILLS</div><h2 class="section-title">관심 기술 분야</h2>
+    <p class="intro">현재 학습 경험과 관심 분야를 중심으로 정리했습니다. 실제 숙련도와 프로젝트 결과에 맞춰 계속 업데이트할 예정입니다.</p>
+    <div class="skills">
+      <span class="chip">Network Security</span><span class="chip">System Security</span><span class="chip">TCP/IP</span><span class="chip">Routing & Switching</span><span class="chip">Linux</span><span class="chip">Firewall</span><span class="chip">Access Control</span><span class="chip">Cloud Infrastructure</span><span class="chip">Infrastructure Security</span>
+    </div>
+  </div></section>
+
+  <section id="goal"><div class="wrap">
+    <div class="section-tag">04 / CAREER GOAL</div><h2 class="section-title">앞으로의 목표</h2>
+    <p class="quote">“배운 것을 실무에 연결하고,<br><span>신뢰할 수 있는 인프라 보안 전문가</span>로 성장하겠습니다.”</p>
+    <div class="timeline" style="margin-top:34px">
+      <div class="item"><h3>기초 역량 강화</h3><p>네트워크와 Linux 시스템의 동작 원리를 탄탄하게 이해하고 보안 설정을 직접 실습합니다.</p></div>
+      <div class="item"><h3>실습 및 프로젝트</h3><p>가상 환경에서 인프라를 구축하고 접근 통제, 통신 보호, 로그 점검 등 보안 요소를 적용합니다.</p></div>
+      <div class="item"><h3>인프라 보안 전문가</h3><p>운영 환경을 이해하는 보안 엔지니어로 성장해 기업의 안정적인 IT 서비스 운영에 기여하고 싶습니다.</p></div>
+    </div>
+  </div></section>
+  <section><div class="wrap"><div class="section-tag">A NOTE</div><p class="quote">“처음부터 잘하는 사람보다,<br>부족한 점을 인정하고 <span>계속 개선하는 사람</span>이 되겠습니다.”</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 이동호 · Infrastructure Security Portfolio</div></footer>
+</body></html>
